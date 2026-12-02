@@ -1,0 +1,83 @@
+<!doctype html><html lang="en" data-store="all"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to play — Sky Diving X</title><meta name="description" content="Learn when to exit the plane, how to steer through scoring rings, and when to deploy and flare in Sky Diving X."><link rel="canonical" href="https://skydiving.reallexi.io/flight-preview.html"><meta property="og:type" content="website"><meta property="og:title" content="How to play — Sky Diving X"><meta property="og:description" content="Learn when to exit the plane, how to steer through scoring rings, and when to deploy and flare in Sky Diving X."><meta property="og:url" content="https://skydiving.reallexi.io/flight-preview.html"><meta property="og:image" content="https://skydiving.reallexi.io/assets/release-feature.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://skydiving.reallexi.io/assets/release-feature.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"How to play","description":"Learn when to exit the plane, how to steer through scoring rings, and when to deploy and flare in Sky Diving X.","url":"https://skydiving.reallexi.io/flight-preview.html","isPartOf":{"@type":"WebSite","name":"Sky Diving X","url":"https://skydiving.reallexi.io"}}</script><script>(function(){
+var p=(function resolveSitePlatform(search, userAgent = '', maxTouchPoints = 0) {
+  const query = new URLSearchParams(search).get('platform')?.trim().toLowerCase();
+  if (['ios', 'android', 'mac', 'web'].includes(query)) return query;
+  if (/Android/i.test(userAgent)) return 'android';
+  if (/iPhone|iPad|iPod/i.test(userAgent)) return 'ios';
+  if (/Macintosh|Mac OS X/i.test(userAgent)) return maxTouchPoints > 1 ? 'ios' : 'mac';
+  return 'all';
+})(location.search,navigator.userAgent,navigator.maxTouchPoints);
+document.documentElement.setAttribute('data-platform',p);
+document.documentElement.setAttribute('data-store',p==='mac'?'ios':p==='web'?'all':p);
+document.addEventListener('DOMContentLoaded',function(){(function scopeSiteLinks(document, location, platform) {
+  if (!['ios', 'android', 'mac', 'web'].includes(platform)) return;
+  for (const link of document.querySelectorAll('a[href]')) {
+    const raw = link.getAttribute('href');
+    if (!raw || raw.startsWith('#')) continue;
+    const url = new URL(raw, location.href);
+    if (url.origin !== location.origin || !['http:', 'https:'].includes(url.protocol)) continue;
+    if (url.searchParams.has('platform')) continue;
+    url.searchParams.set('platform', platform);
+    link.setAttribute('href', url.href);
+  }
+})(document,location,p);});
+// Screenshot/key-art thumbnails open full-size in a native <dialog> -- event delegation, so this
+// runs safely in <head> before the buttons and dialog even exist in the DOM yet. Escape-to-close
+// and focus trapping come free with showModal(); only the backdrop click and the close button need
+// wiring by hand.
+document.addEventListener('click',function(e){
+  var f=e.target.closest('[data-gallery-filter]');
+  if(f){var key=f.getAttribute('data-gallery-filter');document.querySelectorAll('[data-gallery-filter]').forEach(function(b){b.setAttribute('aria-pressed',String(b===f));});document.querySelectorAll('[data-gallery-category]').forEach(function(card){card.hidden=key!=='all'&&card.getAttribute('data-gallery-category')!==key;});return;}
+  var t=e.target.closest('.thumb');
+  if(t){var d=document.querySelector('.lightbox');if(!d)return;var img=d.querySelector('img');
+    img.src=t.getAttribute('data-full');img.alt=t.getAttribute('aria-label')||'';d.showModal();return;}
+  if(e.target.closest('.lightbox-close')){var d2=e.target.closest('.lightbox');if(d2)d2.close();return;}
+  if(e.target.classList&&e.target.classList.contains('lightbox'))e.target.close();
+});})();</script><style>:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#0b1824;color:#edf6fa}*{box-sizing:border-box}body{margin:0}a{color:#9be9ef;text-underline-offset:.2em}header,main,footer{width:min(72rem,100%);margin:auto;padding:1.25rem}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid #345064}nav{display:flex;flex-wrap:wrap;gap:1rem}main{padding-top:3rem}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.08;letter-spacing:-.04em;max-width:19ch;margin:.5rem 0 1rem}h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2;margin-top:2.5rem}.lede{font-size:1.15rem;line-height:1.7;color:#c5dbe6;max-width:65ch}.eyebrow{color:#72d9e8;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}.cta{display:inline-block;background:#72d9e8;color:#102430;padding:.85rem 1.2rem;border-radius:2rem;text-decoration:none;font-weight:750}.secondary{background:#183b50;color:#fff;border:1px solid #46778d}video,img{display:block;max-width:100%;height:auto;border-radius:1rem}video{width:100%;aspect-ratio:16/9;background:#132c3c}.tour{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:1.5rem}.tour figure{margin:0}.tour img{width:100%;aspect-ratio:8/5;object-fit:cover}figcaption,p,li{line-height:1.7}figcaption{padding:.5rem 0;color:#c5dbe6}.steps{max-width:65ch}.steps li{padding:.4rem 0}footer{border-top:1px solid #345064;margin-top:3rem;color:#b0cbd9}a:focus-visible,video:focus-visible{outline:3px solid #ffd475;outline-offset:5px}@media(max-width:42rem){.tour{grid-template-columns:minmax(0,1fr)}main{padding-top:2rem}}[data-when]{display:none}html[data-store=all] [data-when~=all],html[data-store=ios] [data-when~=ios],html[data-store=android] [data-when~=android]{display:inline-block}</style><style data-game-site-shell>
+html body[data-game-site-theme] { --game-surface:#222146; --game-signal:#a597ff; --game-radius:.55rem; --game-cut:22%; --game-art:url("assets/hero.jpg"); }
+html body[data-game-site-theme] > header { border-block-start:.35rem solid var(--game-signal); position:relative; }
+html body[data-game-site-theme] > header .brand { text-wrap:balance; font-weight:850; letter-spacing:-.035em; }
+html body[data-game-site-theme] > footer { border-block-start:.2rem solid var(--game-signal); }
+html body[data-game-site-theme] :is(.card,.gallery-card,.hero-media,.pill) { border-radius:var(--game-radius); }
+html body[data-game-site-theme] main :is(h1,h2) { text-wrap:balance; }
+html body[data-game-site-theme]:not(.landing) main > h1 { margin-block:1.5rem .65rem; font-size:clamp(2rem,6vw,3.55rem); font-weight:900; line-height:1.08; letter-spacing:-.045em; }
+html body[data-game-site-theme]:not(.landing) main h2 { border-inline-start:.3rem solid var(--game-signal); border-inline-end:0; }
+html body[data-game-site-theme] .game-site-transition { position:relative; isolation:isolate; overflow:hidden; inline-size:min(100%,76rem); block-size:clamp(3rem,12vw,8rem); margin:1rem auto; border-radius:var(--game-radius); background:var(--game-surface); border:1px solid var(--game-signal); pointer-events:none; }
+html body[data-game-site-theme].landing .game-site-transition { block-size:clamp(5rem,17vw,13rem); }
+html body[data-game-site-theme] .game-site-transition::before { content:""; position:absolute; inset:0; background:radial-gradient(ellipse at center,#a597ff88,transparent 64%),linear-gradient(125deg,#222146bb,#22214644),var(--game-art) center 48% / cover,var(--game-surface); }
+html body[data-game-site-theme] .game-site-transition span { position:absolute; inset-block:0; inline-size:51%; transform:translateX(-82%); background:linear-gradient(120deg,var(--game-surface),var(--game-signal)); opacity:.85; clip-path:polygon(0 0,100% 0,calc(100% - var(--game-cut)) 100%,0 100%); }
+html body[data-game-site-theme] .game-site-transition span + span { inset-inline-end:0; transform:translateX(82%); clip-path:polygon(var(--game-cut) 0,100% 0,100% 100%,0 100%); }
+html body[data-game-site-theme][data-game-site-theme="comic"] .game-site-transition::before { background-image:radial-gradient(#f1c05677 15%,transparent 17%),radial-gradient(ellipse at center,#f1c05644,transparent 65%),var(--game-art); background-size:10px 10px,cover,cover; }
+html body[data-game-site-theme][data-game-site-theme="comic"] .hero :is(.storefront-title,.tagline) { font-weight:950; letter-spacing:-.045em; }
+html body[data-game-site-theme][data-game-site-theme="horror"] .game-site-transition span { background:linear-gradient(110deg,#0e0a0e,#48222d); }
+html body[data-game-site-theme][data-game-site-theme="horror"] .hero :is(.storefront-title,.tagline) { font-family:Georgia,serif; letter-spacing:.015em; }
+html body[data-game-site-theme][data-game-site-theme="racing"] .game-site-transition span { background:repeating-linear-gradient(118deg,#102535 0 1.8rem,#53bfd0 1.8rem 2rem); }
+@media (prefers-reduced-motion:no-preference) {
+ @supports (animation-timeline:view()) {
+  html body[data-game-site-theme] .game-site-transition { view-timeline-name:--game-doors; }
+  html body[data-game-site-theme] .game-site-transition::before { animation:game-door-depth linear both; animation-timeline:--game-doors; animation-range:entry 12% exit 85%; }
+  html body[data-game-site-theme] .game-site-transition span { animation:game-door-left linear both; animation-timeline:--game-doors; animation-range:entry 12% exit 85%; }
+  html body[data-game-site-theme] .game-site-transition span + span { animation-name:game-door-right; }
+  html body[data-game-site-theme] .game-site-transition:nth-of-type(even) span { animation-range:entry 22% exit 62%; }
+  @keyframes game-door-left { 0%,100% { transform:translateX(-3%); } 52% { transform:translateX(-104%); } }
+  @keyframes game-door-right { 0%,100% { transform:translateX(3%); } 52% { transform:translateX(104%); } }
+  @keyframes game-door-depth { 0% { transform:scale(1); } 75%,100% { transform:scale(1.7); } }
+ }
+ @view-transition { navigation:auto; }
+ ::view-transition-old(root) { animation:game-page-depart .2s ease-in both; }
+ ::view-transition-new(root) { animation:game-page-arrive .35s ease-out both; }
+ @keyframes game-page-depart { to { opacity:0; transform:scale(1.06); } }
+ @keyframes game-page-arrive { from { opacity:0; transform:scale(.98); } }
+}
+</style></head><body data-game-site-theme="arcade"><header><a href="./">Sky Diving X</a><nav aria-label="Site"><a href="./flight-preview.html">How to play</a><a href="./updates.html">Gameplay</a><a href="./leaderboards.html">Leaderboards</a><a href="./support.html">Support</a></nav></header><main><div class="game-site-transition" aria-hidden="true"><span></span><span></span></div>
+    <h1>How to play Sky Diving X</h1>
+    <p class="lede">Wait for the green light, then jump. Point the stick toward the next ring to line up your approach. Push forward to dive or pull back to slow your fall. Follow the altimeter and open your canopy in the pull window.</p>
+    <div class="actions"><a class="cta" data-when="all ios" href="https://apps.apple.com/app/id6809304774">Get for iOS</a><a class="cta secondary" data-when="all android" href="https://play.google.com/store/apps/details?id=io.reallexi.skydiving">Get for Android</a></div>
+    <div class="tour"><figure><img src="assets/upgrade-menu.png" alt="Compact game menus" loading="lazy" width="1180" height="820"><figcaption><strong>Compact game menus</strong><br>Icon controls and small game panels keep the sky in view.</figcaption></figure><figure><img src="assets/upgrade-flight.png" alt="Follow the next gate" loading="lazy" width="1180" height="820"><figcaption><strong>Follow the next gate</strong><br>Live direction and distance cues help you line up precision gates and maintain a chain.</figcaption></figure><figure><img src="assets/upgrade-landing.png" alt="Read the final approach" loading="lazy" width="1180" height="820"><figcaption><strong>Read the final approach</strong><br>Lateral target guidance, a steadier camera and a clear flare cue carry you into touchdown.</figcaption></figure><figure><img src="assets/upgrade-eyewear.png" alt="Choose your lens" loading="lazy" width="1180" height="820"><figcaption><strong>Choose your lens</strong><br>Preview amber, smoke, mirrored and low-light lenses in the equipment store.</figcaption></figure><figure><img src="assets/upgrade-amber.png" alt="A warmer first-person view" loading="lazy" width="1180" height="820"><figcaption><strong>A warmer first-person view</strong><br>Amber lenses reduce sun glare and increase contrast. Turn the lens effect on or off during a jump.</figcaption></figure><figure><img src="assets/upgrade-night.png" alt="Light up the night" loading="lazy" width="1180" height="820"><figcaption><strong>Light up the night</strong><br>Night-vision goggles brighten shadows with a green low-light treatment. Third-person lens effects are optional.</figcaption></figure></div>
+    <h2>Optional eyewear</h2>
+    <p>Amber Sun, Smoke Sun and Night Vision goggles are individual, restorable in-app products, each configured at US $0.99. Your platform store shows the local price before you buy.</p>
+    <p>The lens treatment appears in first person by default when the purchased glasses are equipped. You can disable it at any time, or enable it in third person. Core flight controls, landing guidance and every dropzone remain playable without eyewear.</p>
+    <h2>Make the landing yours</h2>
+    <ol class="steps"><li>Open your canopy in the pull window.</li><li>Use the target offset to correct your approach.</li><li>Pull the flight stick back in the flare window for a softer touchdown.</li></ol>
+    <p>Pause freezes your altitude. Sound, motion, camera and accessibility settings stay within reach.</p>
+    <p><a href="./">Back to the game</a> · <a href="./updates.html">Gameplay trailer</a></p></main><footer><a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a> · <a href="./support.html">Support</a><p>Core gameplay works offline. Ads support free play.</p></footer></body></html>
